@@ -1,0 +1,38 @@
+<resources>
+    <string name="app_name">ThriveWell</string>
+    <string name="launch_screen_slogan">Small Steps. Big Change.</string>
+    <string name="button_get_started">Get Started</string>
+
+    <!-- Navigation -->
+    <string name="nav_habits">Habits</string>
+    <string name="nav_mood">Mood</string>
+    <string name="nav_hydration">Hydration</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Habits -->
+    <string name="add_habit">Add Habit</string>
+    <string name="edit_habit">Edit Habit</string>
+    <string name="habit_name">Habit Name</string>
+    <string name="habit_description">Description</string>
+    <string name="save_habit">Save</string>
+    <string name="delete_habit">Delete</string>
+    <string name="mark_complete">Mark Complete</string>
+    <string name="mark_incomplete">Mark Incomplete</string>
+
+    <!-- Mood -->
+    <string name="add_mood">Log Mood</string>
+    <string name="mood_note">How are you feeling?</string>
+    <string name="save_mood">Save Mood</string>
+
+    <!-- Hydration -->
+    <string name="hydration_reminder">Hydration Reminder</string>
+    <string name="set_interval">Set Reminder Interval</string>
+    <string name="interval_minutes">Minutes</string>
+    <string name="enable_reminders">Enable Reminders</string>
+
+    <!-- Common -->
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+    <string name="today">Today</string>
+    <string name="progress">Progress</string>
+</resources>

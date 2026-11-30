@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tablet-specific dimensions -->
+    <dimen name="tablet_padding">24dp</dimen>
+    <dimen name="tablet_margin">16dp</dimen>
+    <dimen name="tablet_card_elevation">8dp</dimen>
+    <dimen name="tablet_text_size_large">20sp</dimen>
+    <dimen name="tablet_text_size_medium">16sp</dimen>
+    
+    <!-- Phone-specific dimensions -->
+    <dimen name="phone_padding">16dp</dimen>
+    <dimen name="phone_margin">8dp</dimen>
+    <dimen name="phone_card_elevation">4dp</dimen>
+    <dimen name="phone_text_size_large">18sp</dimen>
+    <dimen name="phone_text_size_medium">14sp</dimen>
+</resources>
+
+
+
+
+
+
+
+
+

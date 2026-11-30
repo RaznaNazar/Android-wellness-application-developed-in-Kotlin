@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!--Primary Colour (60%)-->
+    <color name="primary_colour1">#2E4057</color>
+    <color name="primary_colour2">#5C9EAD</color>
+
+    <!--Secondary Colour (30%)-->
+    <color name="secondary_colour">#F6E7CB</color>
+
+    <!--Accent Colour (10%)-->
+    <color name="accent_colour">#FFD600</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
