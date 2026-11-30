@@ -105,38 +105,6 @@ app/src/main/java/com/example/labexam3/
 4. Set up hydration reminders
 5. Add the home screen widget
 
-## Screenshots
-*[Screenshots would be included here showing the main features]*
-
-## Evaluation Criteria Met
-
-### ✅ Code Quality & Organization (2 Marks)
-- **Well-organized code**: Clear package structure, proper naming conventions
-- **Well-documented**: Comprehensive comments explaining functionality
-- **No redundant code**: Efficient implementation without unnecessary code
-
-### ✅ Functionality (3 Marks)
-- **Daily Habit Tracker**: Complete CRUD operations with progress tracking
-- **Mood Journal**: Emoji selector with note-taking and history
-- **Hydration Reminder**: WorkManager-based notifications with customization
-
-### ✅ Creativity & UI Design (2 Marks)
-- **Clean, intuitive design**: Material Design 3 with modern aesthetics
-- **Responsive layout**: Adapts to different screen sizes and orientations
-- **User-friendly navigation**: Bottom navigation with clear visual hierarchy
-
-### ✅ Advanced Features & Data Persistence (3 Marks)
-- **Home Screen Widget**: Real-time habit completion percentage display
-- **SharedPreferences**: Effective data persistence for all user data
-- **WorkManager Integration**: Reliable background notification system
-
-## Future Enhancements
-- **Charts**: Mood trend visualization (MPAndroidChart integration)
-- **Sensor Integration**: Step counting with accelerometer
-- **Cloud Sync**: Backup and restore functionality
-- **Social Features**: Share progress with friends
-- **Analytics**: Detailed wellness insights and reports
-
 ## Development Notes
 - Built with Android API 24+ (Android 7.0+)
 - Uses Kotlin for modern Android development
@@ -145,7 +113,7 @@ app/src/main/java/com/example/labexam3/
 - Optimized for performance and battery life
 
 ## License
-This project is developed for educational purposes as part of Lab Exam 3.
+This project is developed for educational purposes.
 
 ---
 **ThriveWell** - Your Personal Wellness Companion 🌱
